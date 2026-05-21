@@ -1,0 +1,6 @@
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\bin\Debug\biblio.dll
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\bin\Debug\biblio.pdb
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\obj\Debug\biblio.csproj.AssemblyReference.cache
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\obj\Debug\biblio.csproj.CoreCompileInputs.cache
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\obj\Debug\biblio.dll
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\biblio\obj\Debug\biblio.pdb

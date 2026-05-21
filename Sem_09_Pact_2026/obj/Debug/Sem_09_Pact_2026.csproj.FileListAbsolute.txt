@@ -1,0 +1,10 @@
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\bin\Debug\Sem_09_Pact_2026.exe.config
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\bin\Debug\Sem_09_Pact_2026.exe
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\bin\Debug\Sem_09_Pact_2026.pdb
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\bin\Debug\biblio.dll
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\bin\Debug\biblio.pdb
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\obj\Debug\Sem_09_Pact_2026.csproj.AssemblyReference.cache
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\obj\Debug\Sem_09_Pact_2026.csproj.CoreCompileInputs.cache
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\obj\Debug\Sem_09_P.CEA3B821.Up2Date
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\obj\Debug\Sem_09_Pact_2026.exe
+C:\Users\UCC20409\Pictures\Camera Roll\Sem_09_Pact_2026\Sem_09_Pact_2026\obj\Debug\Sem_09_Pact_2026.pdb
